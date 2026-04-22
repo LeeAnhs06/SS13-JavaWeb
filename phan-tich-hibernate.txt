@@ -1,0 +1,7 @@
+Hibernate can khoi tao vi can biet dang dung he quan tri CSDL nao de sinh SQL dung cu phap. Thuoc tinh `hibernate.dialect` chinh la noi cho Hibernate biet dieu do (MySQL/PostgreSQL...). Neu thieu, Hibernate khong xac dinh duoc SQL dialect nen dung startup.
+
+Thuoc tinh de tu dong tao/cap nhat bang tu Entity la `hibernate.hbm2ddl.auto`.
+- update: tao bang moi neu thieu, cap nhat cot co ban
+- create: xoa va tao lai toan bo moi lan chay
+- create-drop: tao luc start, xoa luc stop
+
